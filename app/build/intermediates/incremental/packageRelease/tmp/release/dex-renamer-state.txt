@@ -1,4 +1,0 @@
-#Sun May 31 14:19:30 IST 2026
-base.0=C\:\\Users\\Hemanth Kumar S\\AndroidStudioProjects\\GramaYatri-TicketMachine\\app\\build\\intermediates\\dex\\release\\minifyReleaseWithR8\\classes.dex
-path.0=classes.dex
-renamed.0=classes.dex
