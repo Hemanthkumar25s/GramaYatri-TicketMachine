@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.gramayatri.ticketmachine.TicketMachineConfigTest" tests="16" skipped="0" failures="0" errors="0" timestamp="2026-05-31T08:12:42" hostname="HEMU" time="0.289">
+  <properties/>
+  <testcase name="TimeUtils generates date-based trip ID with correct format" classname="com.gramayatri.ticketmachine.TicketMachineConfigTest" time="0.089"/>
+  <testcase name="Verification token has correct length" classname="com.gramayatri.ticketmachine.TicketMachineConfigTest" time="0.044"/>
+  <testcase name="Verification token excludes confusable characters" classname="com.gramayatri.ticketmachine.TicketMachineConfigTest" time="0.056"/>
+  <testcase name="QR payload encodes special characters in route IDs" classname="com.gramayatri.ticketmachine.TicketMachineConfigTest" time="0.012"/>
+  <testcase name="TimeUtils trip ID ends with today's date" classname="com.gramayatri.ticketmachine.TicketMachineConfigTest" time="0.002"/>
+  <testcase name="Verification token character distribution has sufficient entropy" classname="com.gramayatri.ticketmachine.TicketMachineConfigTest" time="0.048"/>
+  <testcase name="TimeUtils trip ID works with route IDs containing underscores" classname="com.gramayatri.ticketmachine.TicketMachineConfigTest" time="0.002"/>
+  <testcase name="QR payload is correctly formatted" classname="com.gramayatri.ticketmachine.TicketMachineConfigTest" time="0.002"/>
+  <testcase name="TimeUtils generates unique IDs for different routes same day" classname="com.gramayatri.ticketmachine.TicketMachineConfigTest" time="0.001"/>
+  <testcase name="TimeUtils trip ID for empty route produces dash-date only" classname="com.gramayatri.ticketmachine.TicketMachineConfigTest" time="0.001"/>
+  <testcase name="TicketMachineConfig has correct defaults" classname="com.gramayatri.ticketmachine.TicketMachineConfigTest" time="0.004"/>
+  <testcase name="Multiple tokens are likely unique" classname="com.gramayatri.ticketmachine.TicketMachineConfigTest" time="0.004"/>
+  <testcase name="Verification token only contains valid characters" classname="com.gramayatri.ticketmachine.TicketMachineConfigTest" time="0.001"/>
+  <testcase name="TimeUtils trip ID works with numeric route IDs" classname="com.gramayatri.ticketmachine.TicketMachineConfigTest" time="0.001"/>
+  <testcase name="QR payload can be parsed back to extract parameters" classname="com.gramayatri.ticketmachine.TicketMachineConfigTest" time="0.01"/>
+  <testcase name="TicketMachineConfig preserves values" classname="com.gramayatri.ticketmachine.TicketMachineConfigTest" time="0.003"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

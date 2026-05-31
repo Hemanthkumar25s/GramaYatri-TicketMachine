@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.gramayatri.ticketmachine.data.model.ModelsTest" tests="17" skipped="0" failures="0" errors="0" timestamp="2026-05-31T08:12:42" hostname="HEMU" time="0.034">
+  <properties/>
+  <testcase name="VerificationStatus values ordinals are in expected order" classname="com.gramayatri.ticketmachine.data.model.ModelsTest" time="0.003"/>
+  <testcase name="TicketMachineSession toMap contains all fields" classname="com.gramayatri.ticketmachine.data.model.ModelsTest" time="0.005"/>
+  <testcase name="VerificationStatus contains all expected values" classname="com.gramayatri.ticketmachine.data.model.ModelsTest" time="0.004"/>
+  <testcase name="LiveBusLocation toMap contains all fields" classname="com.gramayatri.ticketmachine.data.model.ModelsTest" time="0.004"/>
+  <testcase name="DriverVerification preserves all fields" classname="com.gramayatri.ticketmachine.data.model.ModelsTest" time="0.002"/>
+  <testcase name="TicketMachineSession preserves all fields" classname="com.gramayatri.ticketmachine.data.model.ModelsTest" time="0.0"/>
+  <testcase name="DriverVerification has correct defaults" classname="com.gramayatri.ticketmachine.data.model.ModelsTest" time="0.001"/>
+  <testcase name="VerificationStatus can be parsed from string" classname="com.gramayatri.ticketmachine.data.model.ModelsTest" time="0.001"/>
+  <testcase name="LiveBusLocation preserves all fields" classname="com.gramayatri.ticketmachine.data.model.ModelsTest" time="0.0"/>
+  <testcase name="TicketMachineSession has correct defaults" classname="com.gramayatri.ticketmachine.data.model.ModelsTest" time="0.0"/>
+  <testcase name="LocationSource contains all expected values" classname="com.gramayatri.ticketmachine.data.model.ModelsTest" time="0.001"/>
+  <testcase name="LiveBusLocation has correct defaults" classname="com.gramayatri.ticketmachine.data.model.ModelsTest" time="0.0"/>
+  <testcase name="LocationSource contains TICKET_MACHINE for highest priority" classname="com.gramayatri.ticketmachine.data.model.ModelsTest" time="0.0"/>
+  <testcase name="LiveBusLocation toMap for DRIVER source uses correct name" classname="com.gramayatri.ticketmachine.data.model.ModelsTest" time="0.001"/>
+  <testcase name="LocationSource can be parsed from string" classname="com.gramayatri.ticketmachine.data.model.ModelsTest" time="0.001"/>
+  <testcase name="VerificationStatus throws for invalid string" classname="com.gramayatri.ticketmachine.data.model.ModelsTest" time="0.001"/>
+  <testcase name="TicketMachineSession toMap values have correct types" classname="com.gramayatri.ticketmachine.data.model.ModelsTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

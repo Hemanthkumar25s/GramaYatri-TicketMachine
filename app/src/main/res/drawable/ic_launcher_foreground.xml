@@ -1,0 +1,96 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Ticket body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M28,38 L80,38 Q84,38 84,42 L84,66 Q84,70 80,70 L28,70 Q24,70 24,66 L24,42 Q24,38 28,38 Z" />
+
+    <!-- Ticket perforation line (dashed) -->
+    <path
+        android:fillColor="#FF6F00"
+        android:pathData="M54,38 L54,70"
+        android:strokeWidth="1.5" />
+
+    <!-- Perforation circles -->
+    <path
+        android:fillColor="#1A1A2E"
+        android:pathData="M56.5,38 A2.5,2.5 0 1,1 51.5,38 A2.5,2.5 0 1,1 56.5,38 Z" />
+    <path
+        android:fillColor="#1A1A2E"
+        android:pathData="M56.5,46 A2.5,2.5 0 1,1 51.5,46 A2.5,2.5 0 1,1 56.5,46 Z" />
+    <path
+        android:fillColor="#1A1A2E"
+        android:pathData="M56.5,54 A2.5,2.5 0 1,1 51.5,54 A2.5,2.5 0 1,1 56.5,54 Z" />
+    <path
+        android:fillColor="#1A1A2E"
+        android:pathData="M56.5,62 A2.5,2.5 0 1,1 51.5,62 A2.5,2.5 0 1,1 56.5,62 Z" />
+
+    <!-- Left side: QR code placeholder -->
+    <path
+        android:fillColor="#1A1A2E"
+        android:pathData="M32,44 L40,44 L40,48 L36,48 L36,52 L40,52 L40,56 L32,56 Z" />
+    <path
+        android:fillColor="#1A1A2E"
+        android:pathData="M32,44 L34,44 L34,46 L32,46 Z" />
+    <path
+        android:fillColor="#1A1A2E"
+        android:pathData="M32,48 L32,52 L36,52 L36,48 Z" />
+    <path
+        android:fillColor="#1A1A2E"
+        android:pathData="M38,48 L38,52 L40,52 L40,48 Z" />
+    <path
+        android:fillColor="#1A1A2E"
+        android:pathData="M34,44 L34,46 L36,46 L36,44 Z" />
+    <path
+        android:fillColor="#1A1A2E"
+        android:pathData="M38,56 L40,56 L40,58 L38,58 Z" />
+
+    <!-- Right side: Ticket info lines -->
+    <path
+        android:fillColor="#FF6F00"
+        android:pathData="M60,46 L78,46"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#FF6F00"
+        android:pathData="M60,54 L74,54"
+        android:strokeWidth="2"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#FFB74D"
+        android:pathData="M60,62 L76,62"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round" />
+
+    <!-- Barcode stripes on the bottom -->
+    <path
+        android:fillColor="#1A1A2E"
+        android:pathData="M60,64 L61,64 L61,68 L60,68 Z" />
+    <path
+        android:fillColor="#1A1A2E"
+        android:pathData="M63,64 L65,64 L65,68 L63,68 Z" />
+    <path
+        android:fillColor="#1A1A2E"
+        android:pathData="M67,64 L68,64 L68,68 L67,68 Z" />
+    <path
+        android:fillColor="#1A1A2E"
+        android:pathData="M70,64 L73,64 L73,68 L70,68 Z" />
+    <path
+        android:fillColor="#1A1A2E"
+        android:pathData="M75,64 L78,64 L78,68 L75,68 Z" />
+
+    <!-- Payment symbol indicator -->
+    <path
+        android:fillColor="#FF6F00"
+        android:pathData="M42,62 L42,68 M46,62 L46,68 M40,64 L48,64 M40,66 L48,66"
+        android:strokeWidth="1.5" />
+
+    <!-- Ticket notch at top -->
+    <path
+        android:fillColor="#1A1A2E"
+        android:pathData="M48,38 L52,34 L56,38 Z" />
+</vector>

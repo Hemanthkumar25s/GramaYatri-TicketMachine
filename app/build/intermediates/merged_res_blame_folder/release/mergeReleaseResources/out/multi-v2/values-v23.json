@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.gramayatri.ticketmachine.app-mergeReleaseResources-29:/values-v23/values-v23.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\Hemanth Kumar S\\.gradle\\caches\\8.11.1\\transforms\\4dc5de79627c5f681cef56547071350e\\transformed\\work-runtime-2.9.1\\res\\values-v23\\values-v23.xml",
+                    "from": {
+                        "startLines": "2,3",
+                        "startColumns": "4,4",
+                        "startOffsets": "55,121",
+                        "endColumns": "65,62",
+                        "endOffsets": "116,179"
+                    }
+                }
+            ]
+        }
+    ]
+}

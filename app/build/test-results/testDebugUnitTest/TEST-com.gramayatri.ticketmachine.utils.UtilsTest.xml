@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.gramayatri.ticketmachine.utils.UtilsTest" tests="17" skipped="0" failures="0" errors="0" timestamp="2026-05-31T08:12:42" hostname="HEMU" time="0.054">
+  <properties/>
+  <testcase name="buildQrPayload handles route ID with dashes" classname="com.gramayatri.ticketmachine.utils.UtilsTest" time="0.002"/>
+  <testcase name="buildQrPayload and parse back round-trips correctly" classname="com.gramayatri.ticketmachine.utils.UtilsTest" time="0.001"/>
+  <testcase name="buildQrPayload contains driver-verify path" classname="com.gramayatri.ticketmachine.utils.UtilsTest" time="0.001"/>
+  <testcase name="parseLocationSource defaults to PASSENGER for invalid string" classname="com.gramayatri.ticketmachine.utils.UtilsTest" time="0.007"/>
+  <testcase name="verificationToken contains only uppercase letters and digits" classname="com.gramayatri.ticketmachine.utils.UtilsTest" time="0.004"/>
+  <testcase name="verificationToken has sufficient entropy" classname="com.gramayatri.ticketmachine.utils.UtilsTest" time="0.005"/>
+  <testcase name="verificationToken excludes ambiguous characters I O 0 1" classname="com.gramayatri.ticketmachine.utils.UtilsTest" time="0.016"/>
+  <testcase name="parseLocationSource defaults to PASSENGER for empty string" classname="com.gramayatri.ticketmachine.utils.UtilsTest" time="0.002"/>
+  <testcase name="parseLocationSource is case-sensitive" classname="com.gramayatri.ticketmachine.utils.UtilsTest" time="0.001"/>
+  <testcase name="buildQrPayload creates valid URL scheme" classname="com.gramayatri.ticketmachine.utils.UtilsTest" time="0.001"/>
+  <testcase name="parseLocationSource returns correct source for valid string" classname="com.gramayatri.ticketmachine.utils.UtilsTest" time="0.0"/>
+  <testcase name="buildQrPayload is correctly ordered" classname="com.gramayatri.ticketmachine.utils.UtilsTest" time="0.001"/>
+  <testcase name="generated tokens are not predictable from input" classname="com.gramayatri.ticketmachine.utils.UtilsTest" time="0.001"/>
+  <testcase name="token TTL is exactly 10 minutes" classname="com.gramayatri.ticketmachine.utils.UtilsTest" time="0.001"/>
+  <testcase name="verificationTokens are not sequential" classname="com.gramayatri.ticketmachine.utils.UtilsTest" time="0.005"/>
+  <testcase name="parseLocationSource defaults to PASSENGER for null" classname="com.gramayatri.ticketmachine.utils.UtilsTest" time="0.001"/>
+  <testcase name="verificationToken has exact length 10" classname="com.gramayatri.ticketmachine.utils.UtilsTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

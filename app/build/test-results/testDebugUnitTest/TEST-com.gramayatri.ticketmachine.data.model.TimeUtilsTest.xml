@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.gramayatri.ticketmachine.data.model.TimeUtilsTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-05-31T08:12:42" hostname="HEMU" time="0.014">
+  <properties/>
+  <testcase name="generateDateBasedTripId produces valid date" classname="com.gramayatri.ticketmachine.data.model.TimeUtilsTest" time="0.004"/>
+  <testcase name="generateDateBasedTripId handles long route ID" classname="com.gramayatri.ticketmachine.data.model.TimeUtilsTest" time="0.001"/>
+  <testcase name="generateDateBasedTripId has correct structure" classname="com.gramayatri.ticketmachine.data.model.TimeUtilsTest" time="0.001"/>
+  <testcase name="generateDateBasedTripId handles single character route" classname="com.gramayatri.ticketmachine.data.model.TimeUtilsTest" time="0.001"/>
+  <testcase name="generateDateBasedTripId uses today's date" classname="com.gramayatri.ticketmachine.data.model.TimeUtilsTest" time="0.001"/>
+  <testcase name="multiple calls on same route produce same date" classname="com.gramayatri.ticketmachine.data.model.TimeUtilsTest" time="0.001"/>
+  <testcase name="generateDateBasedTripId handles route with special characters" classname="com.gramayatri.ticketmachine.data.model.TimeUtilsTest" time="0.001"/>
+  <testcase name="generateDateBasedTripId year is current year" classname="com.gramayatri.ticketmachine.data.model.TimeUtilsTest" time="0.002"/>
+  <testcase name="generateDateBasedTripId date format uses leading zeros" classname="com.gramayatri.ticketmachine.data.model.TimeUtilsTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

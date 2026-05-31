@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.gramayatri.ticketmachine.TicketMachineConfigTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-05-30T12:56:32" hostname="HEMU" time="0.071">
+  <properties/>
+  <testcase name="Verification token has correct length" classname="com.gramayatri.ticketmachine.TicketMachineConfigTest" time="0.048"/>
+  <testcase name="TimeUtils generates date-based trip ID" classname="com.gramayatri.ticketmachine.TicketMachineConfigTest" time="0.013"/>
+  <testcase name="QR payload is correctly formatted" classname="com.gramayatri.ticketmachine.TicketMachineConfigTest" time="0.007"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

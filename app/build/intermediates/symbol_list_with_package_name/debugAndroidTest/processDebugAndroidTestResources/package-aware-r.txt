@@ -1,0 +1,3 @@
+com.gramayatri.ticketmachine.test
+style WhiteBackgroundDialogTheme
+style WhiteBackgroundTheme
